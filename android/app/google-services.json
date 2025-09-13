@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "562746735836",
+    "project_id": "ai-test-e6adb",
+    "storage_bucket": "ai-test-e6adb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562746735836:android:3b948272e2ae719685c819",
+        "android_client_info": {
+          "package_name": "com.testAi.ai_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562746735836-qqv30tt8c5t25pkp4fhmcjqs7o6no3e9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeZeN5sUlAy28x_4DRlWjWF3VHVJCxIfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562746735836-qqv30tt8c5t25pkp4fhmcjqs7o6no3e9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "562746735836-1d2ct4luq4aoj15ldogg9ocghj4832bd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.testAi.aiFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>562746735836-1d2ct4luq4aoj15ldogg9ocghj4832bd.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.562746735836-1d2ct4luq4aoj15ldogg9ocghj4832bd</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBG7KZIZE7t_mnvS3E8wPcCRIO9ULFzdUE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>562746735836</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.testAi.aiFlutter</string>
+	<key>PROJECT_ID</key>
+	<string>ai-test-e6adb</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ai-test-e6adb.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:562746735836:ios:310cf9930288464385c819</string>
+</dict>
+</plist>

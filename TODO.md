@@ -1,0 +1,1 @@
+- [x] Revert Bird class in lib/presentation/pages/page1.dart back to RectangleComponent with size 50x50
